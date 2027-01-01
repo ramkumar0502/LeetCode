@@ -12,6 +12,7 @@ class Solution {
          if(ans>check)
          {
             result=nums[i];
+            break;
          }
        }
        return result;
