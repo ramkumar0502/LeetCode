@@ -119,6 +119,7 @@
 | [0090-subsets-ii](https://github.com/ramkumar0502/LeetCode/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/ramkumar0502/LeetCode/tree/master/0118-pascals-triangle) |
 | [0162-find-peak-element](https://github.com/ramkumar0502/LeetCode/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/ramkumar0502/LeetCode/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/ramkumar0502/LeetCode/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ramkumar0502/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/ramkumar0502/LeetCode/tree/master/0216-combination-sum-iii) |
@@ -174,6 +175,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/ramkumar0502/LeetCode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ramkumar0502/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/ramkumar0502/LeetCode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/ramkumar0502/LeetCode/tree/master/0349-intersection-of-two-arrays) |
@@ -184,6 +186,7 @@
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/ramkumar0502/LeetCode/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/ramkumar0502/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/ramkumar0502/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [1034-subarrays-with-k-different-integers](https://github.com/ramkumar0502/LeetCode/tree/master/1034-subarrays-with-k-different-integers) |
@@ -210,6 +213,7 @@
 | [0076-minimum-window-substring](https://github.com/ramkumar0502/LeetCode/tree/master/0076-minimum-window-substring) |
 | [0142-linked-list-cycle-ii](https://github.com/ramkumar0502/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ramkumar0502/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/ramkumar0502/LeetCode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/ramkumar0502/LeetCode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/ramkumar0502/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/ramkumar0502/LeetCode/tree/master/0219-contains-duplicate-ii) |
@@ -372,6 +376,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/ramkumar0502/LeetCode/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/ramkumar0502/LeetCode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ramkumar0502/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 ## Quickselect
 |  |
@@ -428,4 +433,8 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/ramkumar0502/LeetCode/tree/master/0014-longest-common-prefix) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ramkumar0502/LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
