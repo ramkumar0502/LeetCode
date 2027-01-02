@@ -118,6 +118,7 @@
 | [0085-maximal-rectangle](https://github.com/ramkumar0502/LeetCode/tree/master/0085-maximal-rectangle) |
 | [0090-subsets-ii](https://github.com/ramkumar0502/LeetCode/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/ramkumar0502/LeetCode/tree/master/0118-pascals-triangle) |
+| [0152-maximum-product-subarray](https://github.com/ramkumar0502/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/ramkumar0502/LeetCode/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/ramkumar0502/LeetCode/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/ramkumar0502/LeetCode/tree/master/0204-count-primes) |
@@ -394,6 +395,7 @@
 | [0053-maximum-subarray](https://github.com/ramkumar0502/LeetCode/tree/master/0053-maximum-subarray) |
 | [0085-maximal-rectangle](https://github.com/ramkumar0502/LeetCode/tree/master/0085-maximal-rectangle) |
 | [0118-pascals-triangle](https://github.com/ramkumar0502/LeetCode/tree/master/0118-pascals-triangle) |
+| [0152-maximum-product-subarray](https://github.com/ramkumar0502/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/ramkumar0502/LeetCode/tree/master/0392-is-subsequence) |
 | [0943-sum-of-subarray-minimums](https://github.com/ramkumar0502/LeetCode/tree/master/0943-sum-of-subarray-minimums) |
 ## Monotonic Stack
